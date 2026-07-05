@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3er026_000.yaml, hash: 'sha256:20f76ad8ee7e42cca919b1e7217148615614875c35403e8ad82fedbd649a785f'}
+  - {seq: 0, filename: KR3er026_000.yaml, hash: 'sha256:5ea798c93884603136bebedebc7c539591c948ad2de6517d2847888d3133bbf5'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3er026_000.markers.yaml, hash: 'sha256:aa87c117d4d49e6b12c5719a096070f592536f538ada5e831c0d881df36dbc6d'}
+  - {seq: 0, role: markers, filename: assets/KR3er026_000.markers.yaml, hash: 'sha256:c8f0880a4f7f7c9a4404598160c4e3cbb6bd4eafb151941f489b234e48762c6f'}
 table_of_contents:
 - ref:
     seq: 0
@@ -1221,7 +1221,4 @@ table_of_contents:
   label: 十三方詩
   type: section
   level: 1
-hash: sha256:62e28a0e2ba2093943ff6d663807898645a9aea1193c383fcfadeff1a38b33a3
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:d18a24e6c7adce1f04784afaa68120aa84803f31acd7616c09bbbaafb70c4572
