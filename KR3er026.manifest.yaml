@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3er026/v1
 canonical_location: https://kanripo.org/bkk/KR3er026/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 考證病源
   identifiers:
@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3er026_000.yaml, hash: 'sha256:5ea798c93884603136bebedebc7c539591c948ad2de6517d2847888d3133bbf5'}
+  - {seq: 0, filename: KR3er026_000.yaml, hash: 'sha256:a90b7ff3bf6b28c2864f2b45d3a5ef4de292a66c55493df02c3260e91dd25d32'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3er026_000.markers.yaml, hash: 'sha256:c8f0880a4f7f7c9a4404598160c4e3cbb6bd4eafb151941f489b234e48762c6f'}
+  - {seq: 0, role: markers, filename: assets/KR3er026_000.markers.yaml, hash: 'sha256:88ba817c5bba97560466d93816ff1841aac91ad8c8e5b1f7b2818cdc0bb0a4ef'}
 table_of_contents:
 - ref:
     seq: 0
@@ -1221,4 +1221,7 @@ table_of_contents:
   label: 十三方詩
   type: section
   level: 1
-hash: sha256:d18a24e6c7adce1f04784afaa68120aa84803f31acd7616c09bbbaafb70c4572
+hash: sha256:8b60513096462af522a097c2acfdfbdf53a679779fa37ed1db0f979448562594
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
