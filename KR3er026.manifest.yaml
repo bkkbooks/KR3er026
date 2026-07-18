@@ -19,7 +19,7 @@ assets:
   parts:
   - {seq: 0, filename: KR3er026_000.yaml, hash: 'sha256:a90b7ff3bf6b28c2864f2b45d3a5ef4de292a66c55493df02c3260e91dd25d32'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3er026_000.markers.yaml, hash: 'sha256:88ba817c5bba97560466d93816ff1841aac91ad8c8e5b1f7b2818cdc0bb0a4ef'}
+  - {seq: 0, role: markers, filename: assets/KR3er026_000.markers.yaml, hash: 'sha256:bddf83f835e070c2f2b73fb661f9a21bd29ffd050908108e3fa0456718642208'}
 table_of_contents:
 - ref:
     seq: 0
@@ -1221,7 +1221,7 @@ table_of_contents:
   label: 十三方詩
   type: section
   level: 1
-hash: sha256:8b60513096462af522a097c2acfdfbdf53a679779fa37ed1db0f979448562594
+hash: sha256:f49fdc208d087ca643f283aa2c4afc617864dcff26ca1f13e769049a207c9fa0
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20

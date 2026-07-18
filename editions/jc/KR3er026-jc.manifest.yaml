@@ -19,7 +19,7 @@ assets:
   parts:
   - {seq: 0, filename: KR3er026_000-jc.yaml, hash: 'sha256:5ea798c93884603136bebedebc7c539591c948ad2de6517d2847888d3133bbf5'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3er026_000-jc.markers.yaml, hash: 'sha256:8369aafedb2fbd815e649f6a87ace584cf3a161b465a1a3d252d64a7e1ef5027'}
+  - {seq: 0, role: markers, filename: assets/KR3er026_000-jc.markers.yaml, hash: 'sha256:a782a0c9ba90139c8fafb9a254c49c418ab139fee7a88ef6847337e30f34c85d'}
 table_of_contents:
 - ref:
     seq: 0
@@ -1221,4 +1221,4 @@ table_of_contents:
   label: 十三方詩
   type: section
   level: 1
-hash: sha256:4d45e55e775c9977391e885a261c1485f948f9413384fabf82a904710d899626
+hash: sha256:1c757f8d6b5b337267eb8261ad458bfe304231930106f2cb6afff1afd5e92f97
